@@ -1,0 +1,12 @@
+MERIDIAN LOGISTICS — BAY 7 DOOR & ALARM ACTIVITY LOG
+Case Reference: CASE-002 (Office Equipment Disappearance)
+Document ID: AL-2026-1021
+Date: 2026-10-21
+
+ACTIVITY LOG:
+- 07:58 PM | Badge #WH-112 (Owen Brooks) | Bay 7 Dispatch Office | Entry
+- 08:05 PM | Badge #WH-041 (David Kim) | Bay 7 Dispatch Office | Exit
+- 09:18 PM | Loading Dock Gate 7 | Manual Override Opened (Logged by Night Guard Terminal)
+- 09:24 PM | Badge #WH-112 (Owen Brooks) | Bay 7 Dispatch Office | Exit
+- 09:40 PM | Loading Dock Gate 7 | Closed
+- 10:15 PM | Bay 7 Dispatch Office | Motion Sensor Idle

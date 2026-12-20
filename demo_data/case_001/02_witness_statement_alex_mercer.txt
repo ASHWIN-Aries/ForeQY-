@@ -1,0 +1,11 @@
+WITNESS STATEMENT — ALEX MERCER
+Case Reference: CASE-001 (Missing Laptop Incident)
+Document ID: WS-2026-1114-A
+Recorded Date: 2026-11-14 at 02:00 PM
+Witness: Alex Mercer, Junior Forensic Analyst
+Interviewer: Det. Marcus Cole
+
+STATEMENT:
+"I arrived at Lab Room 3B at 10:45 AM to review network packet captures. At 11:15 AM, I clearly saw the Dell Latitude 7440 laptop (Asset Tag FQ-LT-409) sitting on Desk 4 next to the monitor. I stepped out to the breakroom at 11:25 AM.
+
+At approximately 11:30 AM, while walking back along the 3rd floor corridor toward Lab Room 3B, I saw external contractor Victor Hale entering Lab Room 3B carrying a black backpack. He was wearing a dark navy jacket. I assumed he was checking the HVAC sensor as scheduled, so I went to the print station instead and returned to my desk at 12:05 PM. When I came back at 12:05 PM, I did not pay attention to Desk 4."

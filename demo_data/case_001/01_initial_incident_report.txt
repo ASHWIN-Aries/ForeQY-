@@ -1,0 +1,20 @@
+VERIDIAN ANALYTICS CORP — INITIAL INCIDENT REPORT
+Case Reference: CASE-001 (Missing Laptop Incident)
+Document ID: IR-2026-1114-01
+Date of Report: 2026-11-14
+Reported By: Sarah Jenkins, IT Operations Lead
+Location: Lab Room 3B, 3rd Floor, Veridian Analytics Building
+
+SUMMARY OF INCIDENT:
+On November 14, 2026, at 01:30 PM, Sarah Jenkins reported that a company-issued Dell Latitude 7440 forensic workstation (Asset Tag: FQ-LT-409, Serial: VN-88342-X) was missing from Desk 4 inside Lab Room 3B.
+
+BACKGROUND:
+- Lab Room 3B is a restricted-access workspace opened at 09:00 AM by Security Officer Ray Thomas.
+- The laptop was last confirmed present on Desk 4 during the morning team standup and was actively connected to the internal docking station until 11:15 AM.
+- At 01:25 PM, Sarah Jenkins returned from lunch to retrieve the device for a scheduled audit and discovered that the laptop and its power adapter were gone.
+- The docking station remained on the desk, and no signs of forced entry were observed on the Lab Room 3B smart-lock door.
+
+IMMEDIATE ACTIONS TAKEN:
+1. IT Security remotely locked the device's BitLocker recovery profile at 01:40 PM.
+2. Building security was notified to preserve badge access logs for the 3rd floor.
+3. Preliminary witness interviews were scheduled for 02:00 PM.

@@ -1,0 +1,10 @@
+EMPLOYEE STATEMENT — DAVID KIM
+Case Reference: CASE-002 (Office Equipment Disappearance)
+Document ID: ES-2026-1022-01
+Date: 2026-10-22
+Employee: David Kim, Warehouse Supervisor
+
+STATEMENT:
+"On October 21, 2026, I completed the evening shift handoff at 08:00 PM. At that time, the Zebra thermal printer ML-PRT-204 and both IronKey tokens EK-11 and EK-12 were inside the Bay 7 Dispatch Cabinet. I locked the cabinet before leaving the floor at 08:05 PM.
+
+Night shift operator Owen Brooks was assigned to Bay 7 from 08:00 PM to 04:00 AM."

@@ -1,0 +1,17 @@
+{
+  "name": "ForeQY AI — Forensic Query AI",
+  "short_name": "ForeQY AI",
+  "description": "Ask Evidence. Discover Facts. Anywhere.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080D18",
+  "theme_color": "#080D18",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

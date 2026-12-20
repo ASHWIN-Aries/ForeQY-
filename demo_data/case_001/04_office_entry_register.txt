@@ -1,0 +1,17 @@
+VERIDIAN ANALYTICS CORP — OFFICE ENTRY & BADGE REGISTER
+Case Reference: CASE-001 (Missing Laptop Incident)
+Document ID: OER-2026-1114
+Date: 2026-11-14
+Zone: 3rd Floor Corridor & Lab Room 3B
+
+TIMESTAMP LOG:
+- 09:00 AM | Badge #SEC-01 (Ray Thomas, Security) | Lab Room 3B | Door Unlocked / Office Opened
+- 09:12 AM | Badge #EMP-104 (Sarah Jenkins, IT Lead) | Lab Room 3B | Entry
+- 10:45 AM | Badge #EMP-219 (Alex Mercer, Junior Analyst) | Lab Room 3B | Entry
+- 11:28 AM | Badge #VIS-14 (Issued to Victor Hale, Contractor) | 3rd Floor Corridor Door | Entry
+- 11:55 AM | Badge #EMP-104 (Sarah Jenkins, IT Lead) | Lab Room 3B | Exit (Lunch)
+- 12:05 PM | Badge #EMP-219 (Alex Mercer, Junior Analyst) | Lab Room 3B | Entry
+- 12:14 PM | Badge #MNT-03 (Maintenance Pool Card) | Lab Room 3B | Entry
+- 12:19 PM | Badge #MNT-03 (Maintenance Pool Card) | Service Elevator | Access
+- 01:25 PM | Badge #EMP-104 (Sarah Jenkins, IT Lead) | Lab Room 3B | Entry
+- 01:30 PM | Incident Logged | Lab Room 3B | Missing Laptop Reported

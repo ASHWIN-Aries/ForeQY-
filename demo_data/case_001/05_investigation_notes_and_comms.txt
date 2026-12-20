@@ -1,0 +1,18 @@
+INVESTIGATION NOTES & COMMUNICATION RECORD
+Case Reference: CASE-001 (Missing Laptop Incident)
+Document ID: INC-2026-1114-05
+Prepared By: Det. Marcus Cole & Dr. Priya Nair
+
+COMMUNICATION RECORD (INTERNAL EMAIL & SECURITY LOG):
+[2026-11-14 01:35 PM] From: Sarah Jenkins <s.jenkins@veridian.local> To: Security Desk
+Subject: Urgent - Missing Forensic Laptop FQ-LT-409
+"Laptop FQ-LT-409 was on Desk 4 before I left for lunch at 11:55 AM. Please pull Lab 3B CCTV footage immediately."
+
+[2026-11-14 01:48 PM] From: Ray Thomas (Security) To: Sarah Jenkins
+"Corridor camera CAM-3B-HALL was offline for scheduled firmware maintenance from 11:00 AM to 01:00 PM. No video footage is available for that window."
+
+INVESTIGATOR NOTES:
+1. Timing discrepancy noted between Witness Statement A (Alex Mercer) and Witness Statement B (Nina Patel) regarding Victor Hale's whereabouts at 11:30 AM.
+2. Badge #VIS-14 (Victor Hale) was recorded at the 3rd Floor Corridor Door at 11:28 AM, prior to Nina Patel's 11:30 AM cafeteria meeting.
+3. Maintenance Pool Card #MNT-03 entered Lab Room 3B at 12:14 PM and accessed the Service Elevator at 12:19 PM. The identity of the person using #MNT-03 is not yet confirmed in available records.
+4. Network telemetry shows FQ-LT-409 has not connected to any network since 11:15 AM.

@@ -1,0 +1,11 @@
+MERIDIAN LOGISTICS — INCIDENT REPORT
+Case Reference: CASE-002 (Office Equipment Disappearance)
+Document ID: IR-2026-1022-01
+Date: 2026-10-22
+Reported By: David Kim, Warehouse Supervisor
+Location: Bay 7 Dispatch Office, Meridian Logistics Hub
+
+INCIDENT DETAILS:
+At 07:15 AM on October 22, 2026, morning dispatch staff discovered that one Zebra ZT411 industrial thermal label printer (Asset ID: ML-PRT-204) and two encrypted IronKey USB hardware tokens (Token IDs: EK-11 and EK-12) were missing from the Bay 7 Dispatch Cabinet.
+
+The cabinet lock was found unlatched without visible damage.

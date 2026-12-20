@@ -1,0 +1,10 @@
+MERIDIAN LOGISTICS — EQUIPMENT REGISTER
+Case Reference: CASE-002 (Office Equipment Disappearance)
+Document ID: ER-2026-1021
+Last Updated: 2026-10-21
+
+REGISTERED ITEMS — BAY 7 DISPATCH:
+1. Zebra ZT411 Thermal Printer | Asset ID: ML-PRT-204 | Status: Checked out to Bay 7 (Oct 21, 08:00 AM) | Return Status: NOT RETURNED
+2. IronKey Encrypted USB Token | Asset ID: EK-11 | Assigned: Bay 7 Manifest Signing | Return Status: NOT RETURNED
+3. IronKey Encrypted USB Token | Asset ID: EK-12 | Assigned: Bay 7 Backup Key | Return Status: NOT RETURNED
+4. Barcode Scanner Honeywell 1950g | Asset ID: ML-SCN-088 | Status: Present on Charging Dock
